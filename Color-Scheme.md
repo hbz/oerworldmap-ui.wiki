@@ -16,7 +16,7 @@ bright blue: hsl (205, 80%, 50%) | rgb (26, 145, 230) | #1A91E6
 
 light blue: hsl (205, 80%, 70%) | rgb (117, 189, 240) | #75BDF0
 
-light blue: hsl (205, 80%, 90%) | rgb (209, 233, 250) | #D1E9FA
+lightest blue: hsl (205, 80%, 90%) | rgb (209, 233, 250) | #D1E9FA
 
 yellow: hsl (54, 100%, 50%) | rgb (255, 230, 0) | #FFE600
 
