@@ -8,18 +8,18 @@
 
 Currently the color scheme of the UI is based on a bright blue, lighter and darker shades are defined by gain or decline lightnes.
 
-blue-darkest: hsl (205, 80%, 10%) | rgb (5, 29, 46) | #051D2E
+- ![#051D2E](https://placehold.it/15/051D2E/000000?text=+) blue-darkest: hsl (205, 80%, 10%) | rgb (5, 29, 46) | #051D2E
 
-blue-dark: hsl (205, 80%, 30%) | rgb (15, 87, 138) | #0F578A
+- ![#0F578A](https://placehold.it/15/0F578A/000000?text=+) blue-dark: hsl (205, 80%, 30%) | rgb (15, 87, 138) | #0F578A
 
-blue: hsl (205, 80%, 50%) | rgb (26, 145, 230) | #1A91E6
+- ![#1A91E6](https://placehold.it/15/1A91E6/000000?text=+) blue: hsl (205, 80%, 50%) | rgb (26, 145, 230) | #1A91E6
 
-blue-light: hsl (205, 80%, 70%) | rgb (117, 189, 240) | #75BDF0
+- ![#75BDF0](https://placehold.it/15/75BDF0/000000?text=+) blue-light: hsl (205, 80%, 70%) | rgb (117, 189, 240) | #75BDF0
 
-blue-lightest: hsl (205, 80%, 90%) | rgb (209, 233, 250) | #D1E9FA
+- ![#D1E9FA](https://placehold.it/15/D1E9FA/000000?text=+) blue-lightest: hsl (205, 80%, 90%) | rgb (209, 233, 250) | #D1E9FA
 
-yellow: hsl (54, 100%, 50%) | rgb (255, 230, 0) | #FFE600
+- ![#FFE600](https://placehold.it/15/FFE600/000000?text=+) yellow: hsl (54, 100%, 50%) | rgb (255, 230, 0) | #FFE600
 
-green: hsl (80, 55%, 50%) | rgb (151, 198, 57) | #97C639
+- ![#97C639](https://placehold.it/15/97C639/000000?text=+) green: hsl (80, 55%, 50%) | rgb (151, 198, 57) | #97C639
 
-orange: hsl (30, 100%, 50%)|rgb (255, 128, 0)| #FF8000
+- ![#FF8000](https://placehold.it/15/FF8000/000000?text=+) orange: hsl (30, 100%, 50%)|rgb (255, 128, 0)| #FF8000
