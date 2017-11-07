@@ -1,2 +1,2 @@
 # Landingpage
-* [29.6.2017](https://slack-files.com/T4XPH26RK-F7VGS4K6C-603a3d069e)
+* [29.6.2017](https://user-images.githubusercontent.com/15141949/27696396-c873f0be-5cf1-11e7-8402-624486703374.png)
