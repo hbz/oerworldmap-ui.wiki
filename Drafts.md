@@ -22,6 +22,7 @@
 * [8.11.2017](https://user-images.githubusercontent.com/15141949/32516122-8b619208-c402-11e7-8ba6-289e1ec928a3.png)
 
 ### FAQ
+* [8.11.2017](https://user-images.githubusercontent.com/15141949/32516505-df5245be-c403-11e7-8713-c9c345d012fa.png)
 
 ### Contribute
 
