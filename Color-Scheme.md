@@ -24,11 +24,10 @@ Currently the color scheme of the UI is based on a bright blue, lighter and dark
 
 - ![#FF8000](https://placehold.it/15/FF8000/000000?text=+) orange: hsl (30, 100%, 50%) | rgb (255, 128, 0)| #FF8000
 
+- ![#F5F5F5](https://placehold.it/15/B3B3B3/000000?text=+) grey-lightest: hsl (0, 0%, 96%) | rgb (245, 245, 245)| #F5F5F5
 
-- ![#F5F5F5](https://placehold.it/15/B3B3B3/000000?text=+) grey-lightest: hsl (0, 0%, 70%) | rgb (179, 179, 179)| #B3B3B3
+- ![#CCCCCC](https://placehold.it/15/B3B3B3/000000?text=+) grey-light: hsl (0, 0%, 80%) | rgb (204, 204, 204)| #CCCCCC
 
-- ![#CCCCCC](https://placehold.it/15/B3B3B3/000000?text=+) grey-light: hsl (0, 0%, 70%) | rgb (179, 179, 179)| #B3B3B3
-
-- ![#999999](https://placehold.it/15/B3B3B3/000000?text=+) grey: hsl (0, 0%, 70%) | rgb (179, 179, 179)| #B3B3B3
+- ![#999999](https://placehold.it/15/B3B3B3/000000?text=+) grey: hsl (0, 0%, 60%) | rgb (153, 153, 153)| #999999
 
 - ![#666666](https://placehold.it/15/666666/000000?text=+) grey-dark: hsl (0, 0%, 40%) | rgb (102, 102, 102)| #666666
