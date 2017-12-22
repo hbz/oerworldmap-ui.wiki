@@ -8,7 +8,7 @@
 
 ### Index Column
 * 25.9.2017 / [base](https://user-images.githubusercontent.com/15141949/30817928-790778b6-a21a-11e7-82bd-0955a1e95dda.png) / [filter-dropdown](https://user-images.githubusercontent.com/15141949/30817935-7db53e70-a21a-11e7-854b-e50819f1e570.png) / [calendar](https://user-images.githubusercontent.com/15141949/30817943-833894dc-a21a-11e7-9c59-8c1b2250cbae.png)
-* 22.12.2017 / [base (with font-sizes)](https://user-images.githubusercontent.com/3071485/34301668-c5ef2d9c-e72d-11e7-9ea8-894627a635ea.png)
+* 22.12.2017 / [base (with font-sizes)](https://user-images.githubusercontent.com/3071485/34301668-c5ef2d9c-e72d-11e7-9ea8-894627a635ea.png) / [extended filters](https://user-images.githubusercontent.com/3071485/34306216-4fca5f5a-e742-11e7-8c8a-2e37df908a53.png) / [extended filters, dropdown](https://user-images.githubusercontent.com/3071485/34306215-4fad4cbc-e742-11e7-8b4e-8473be2425ac.png)
 
 ### Detail Column
 * 25.9.2017 / [project](https://user-images.githubusercontent.com/15141949/30818038-c10d7f20-a21a-11e7-85d8-0940721b7fa5.png) / [organization](https://user-images.githubusercontent.com/15141949/30818055-cab3f752-a21a-11e7-9443-7dcba1957c54.png)
