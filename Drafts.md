@@ -27,9 +27,9 @@
 ### Countryview
 
 ### Single Resource View
-* Service | [service about](https://user-images.githubusercontent.com/15141949/36306729-6373a5cc-1319-11e8-86e9-babe7535d180.png)
-* Event | [event about](https://user-images.githubusercontent.com/15141949/36306969-45d90dda-131a-11e8-8c86-65629fa000ec.png) | [event presenter](https://user-images.githubusercontent.com/15141949/36307192-56e5f51a-131b-11e8-806a-a2c034b1e1bb.png)
+* Service | [service about](https://user-images.githubusercontent.com/15141949/36307423-65eff280-131c-11e8-9e3f-fc2344d9040e.png) | [service lighthouse comments](https://user-images.githubusercontent.com/15141949/36307424-66089cf4-131c-11e8-92ca-ba3f8c21deec.png) | [service comments](https://user-images.githubusercontent.com/15141949/36307425-66246592-131c-11e8-9cf1-4aad535166ca.png) | [service contact](https://user-images.githubusercontent.com/15141949/36307426-66444c04-131c-11e8-8d28-bf3357b2eaea.png)
 
+* Event | [event about](https://user-images.githubusercontent.com/15141949/36307420-65a4a3f2-131c-11e8-8ee8-bc6e2db0f450.png) | [event presenter](https://user-images.githubusercontent.com/15141949/36307422-65c24f06-131c-11e8-972d-c95df38db946.png)
 
 ### Resource Edit Form
 * 7.11.2017 / [grey collapsed](https://user-images.githubusercontent.com/15141949/32515490-8eae1bc2-c400-11e7-8cea-a903a484983e.png) / [grey full length](https://user-images.githubusercontent.com/15141949/32515491-8eced47a-c400-11e7-965d-3f958f175e4a.png) / [blue collapsed](https://user-images.githubusercontent.com/15141949/32515306-078327b4-c400-11e7-8ad7-7a19c709011e.png) / [blue full length](https://user-images.githubusercontent.com/15141949/32515307-07b081e6-c400-11e7-9393-3a00973f6dba.png)
