@@ -27,8 +27,8 @@
 ### Countryview
 
 ### Single Resource View
-* [service about](https://user-images.githubusercontent.com/15141949/36306729-6373a5cc-1319-11e8-86e9-babe7535d180.png)
-* [event about](https://user-images.githubusercontent.com/15141949/36306969-45d90dda-131a-11e8-8c86-65629fa000ec.png)
+* Service [service about](https://user-images.githubusercontent.com/15141949/36306729-6373a5cc-1319-11e8-86e9-babe7535d180.png)
+* Event [event about](https://user-images.githubusercontent.com/15141949/36306969-45d90dda-131a-11e8-8c86-65629fa000ec.png)
 
 ### Resource Edit Form
 * 7.11.2017 / [grey collapsed](https://user-images.githubusercontent.com/15141949/32515490-8eae1bc2-c400-11e7-8cea-a903a484983e.png) / [grey full length](https://user-images.githubusercontent.com/15141949/32515491-8eced47a-c400-11e7-965d-3f958f175e4a.png) / [blue collapsed](https://user-images.githubusercontent.com/15141949/32515306-078327b4-c400-11e7-8ad7-7a19c709011e.png) / [blue full length](https://user-images.githubusercontent.com/15141949/32515307-07b081e6-c400-11e7-9393-3a00973f6dba.png)
