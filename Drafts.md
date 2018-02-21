@@ -52,7 +52,7 @@
 
 ### Popover
 
-[popover list organization](https://user-images.githubusercontent.com/15141949/36479831-6a54d6fa-170a-11e8-97dd-822c302673a1.png)
+* [popover list organization](https://user-images.githubusercontent.com/15141949/36479831-6a54d6fa-170a-11e8-97dd-822c302673a1.png)
 
 ### News
 * [8.11.2017](https://user-images.githubusercontent.com/15141949/32516122-8b619208-c402-11e7-8ba6-289e1ec928a3.png)
