@@ -55,6 +55,7 @@
 ### Popover
 
 * [popover list organization](https://user-images.githubusercontent.com/15141949/36479831-6a54d6fa-170a-11e8-97dd-822c302673a1.png)
+* 06.03.2918 [popover cluster](https://user-images.githubusercontent.com/15141949/37046288-48130dc4-2168-11e8-97f7-497918ade8ab.png) | [popover single](https://user-images.githubusercontent.com/15141949/37046289-48300712-2168-11e8-9fba-0a4fbe3772ad.png) | [popover stack](https://user-images.githubusercontent.com/15141949/37046291-484ddef4-2168-11e8-8fe2-6acb13eb659c.png)
 
 ### News
 * [8.11.2017](https://user-images.githubusercontent.com/15141949/32516122-8b619208-c402-11e7-8ba6-289e1ec928a3.png)
