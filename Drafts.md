@@ -38,7 +38,7 @@
 
 * 19.02.2018 | [modal login / register](https://user-images.githubusercontent.com/15141949/36374483-c7191f18-156b-11e8-9f90-7585bb467723.png)
 * 06.03.2018 | [modal login / register](https://user-images.githubusercontent.com/15141949/37044533-fd31dd8e-2163-11e8-8f3b-58d1d67374fa.png)
-
+* 07.03.2018 | [lighthouse comment](https://user-images.githubusercontent.com/15141949/37100643-c88f6bee-2223-11e8-8dbb-06678b566d1e.png)
 
 ### Dropdown
 
