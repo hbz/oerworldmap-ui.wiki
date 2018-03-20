@@ -65,7 +65,7 @@
 * [8.11.2017](https://user-images.githubusercontent.com/15141949/32516505-df5245be-c403-11e7-8713-c9c345d012fa.png) | [20.3.2018](https://user-images.githubusercontent.com/15141949/37670272-2a833cbe-2c69-11e8-9663-6afb7a731a0a.png)
 
 ### Contribute
-* [20.3.2018](https://user-images.githubusercontent.com/15141949/37670271-2a4bc108-2c69-11e8-8d1c-e38ecef74383.png)
+* [20.3.2018](https://user-images.githubusercontent.com/15141949/37670710-47ae7b2c-2c6a-11e8-8b65-40a852084590.png)
 
 ### About
-* [20.3.2018](https://user-images.githubusercontent.com/15141949/37670270-2a25d07e-2c69-11e8-9f94-9330671daedf.png)
+* [20.3.2018](https://user-images.githubusercontent.com/15141949/37670709-4766f5fe-2c6a-11e8-965a-a347be97a840.png)
