@@ -1,1 +1,1 @@
-The design of the OER World Map websites (e.g. Landingpage, static sites) is based on a 12 column layout with an overall width of 988 px. The gutter width is set to 20 px.   
+The design of the OER World Map websites (e.g. Landingpage, static sites) is based on a 12 column layout with an overall width of 988 px. The gutter width is set to 20 px. Reference viewport width for layouts is 1280 px. 
