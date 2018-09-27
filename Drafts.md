@@ -72,3 +72,5 @@
 
 ### About
 * [20.3.2018](https://user-images.githubusercontent.com/15141949/37670709-4766f5fe-2c6a-11e8-965a-a347be97a840.png)
+
+### Extended Filter Section
