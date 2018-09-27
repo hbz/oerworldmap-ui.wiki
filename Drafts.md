@@ -74,3 +74,5 @@
 * [20.3.2018](https://user-images.githubusercontent.com/15141949/37670709-4766f5fe-2c6a-11e8-965a-a347be97a840.png)
 
 ### Extended Filter Section
+* [20180508](https://user-images.githubusercontent.com/15141949/46153178-f3f85a80-c272-11e8-9210-8893a708b024.png)
+* [20180508](https://user-images.githubusercontent.com/15141949/46153179-f3f85a80-c272-11e8-952c-94c98990e58e.png)
